@@ -1,0 +1,7 @@
+base   gradesreviews
+author Grades.com
+email  support@grades.com
+date   2026-12-24
+name   Grades.com Reviews
+desc   Show your Google reviews and reviews from other sites with a Grades.com review widget.
+url    https://www.dokuwiki.org/plugin:gradesreviews
